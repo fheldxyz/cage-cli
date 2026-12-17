@@ -1,5 +1,7 @@
 # cage-cli
 
+![Six cubic cages in increasing girth order: K₄, K₃,₃, Petersen, Heawood, McGee, and Tutte–Coxeter](assets/cages.svg)
+
 Explore small graph-theoretic cages from Python or the command line.
 A **(k, g)-cage** is a simple connected graph with the fewest possible
 vertices among graphs where every vertex has degree k and the shortest
